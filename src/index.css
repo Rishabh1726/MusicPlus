@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #0a0d0c;
+    color: #f2f4f0;
+  }
+
+  .font-display {
+    font-family: 'Space Grotesk', 'Inter', sans-serif;
+  }
+
+  .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+}
+
+/* Subtle horizontal poster gridlines inspired by editorial festival posters */
+.poster-grid-bg {
+  background-image: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.035) 1px,
+    transparent 1px
+  );
+  background-size: 100% 56px;
+}
+
+/* Custom sleek range slider for stem faders */
+input[type='range'].stem-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type='range'].stem-slider::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.14);
+}
+
+input[type='range'].stem-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 13px;
+  height: 13px;
+  margin-top: -4.5px;
+  border-radius: 9999px;
+  background: #d8ff48;
+  border: 2px solid #0a0d0c;
+  box-shadow: 0 0 10px rgba(216, 255, 72, 0.35);
+  transition: transform 0.12s ease;
+}
+
+input[type='range'].stem-slider:hover::-webkit-slider-thumb {
+  transform: scale(1.18);
+}
+
+input[type='range'].stem-slider::-moz-range-track {
+  height: 4px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.14);
+}
+
+input[type='range'].stem-slider::-moz-range-thumb {
+  width: 13px;
+  height: 13px;
+  border-radius: 9999px;
+  background: #d8ff48;
+  border: 2px solid #0a0d0c;
+  box-shadow: 0 0 10px rgba(216, 255, 72, 0.35);
+}

@@ -1,17 +1,17 @@
 # Dependencies
 node_modules/
- 
-# Environment variables and secrets
-.env
-.env.*
- 
+
 # Build output
-.next/
 dist/
-build/
- 
-# Logs
-*.log
- 
-# OS files
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS / Editor
 .DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
